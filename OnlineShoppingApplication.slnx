@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="OnlineShoppingApplication/OnlineShoppingApplication.csproj" />
+  <Project Path="TestProject1/TestProject1.csproj" Id="ab154f67-5a92-4359-a00f-a937ee94a01f" />
+</Solution>
